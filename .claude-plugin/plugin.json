@@ -1,6 +1,7 @@
 {
   "name": "prompt-bar",
   "version": "0.1.0",
-  "description": "A bar above the prompt: context and usage-limit rings, prompt cache state, and Sharpen / Go bigger prompt rewrites",
-  "types": "./types/index.d.ts"
+  "description": "A bar above the prompt: context and usage-limit rings, prompt cache state, and Sharpen / Elevate prompt rewrites",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
 }

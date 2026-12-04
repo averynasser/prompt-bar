@@ -37,3 +37,7 @@ Remove it with `claude plugin uninstall prompt-bar`. Tested on Claude Code 2.1.3
 ```
 claude plugin test .
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
