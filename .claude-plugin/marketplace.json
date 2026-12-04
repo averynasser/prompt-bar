@@ -1,0 +1,5 @@
+{
+  "name": "prompt-bar-local",
+  "owner": { "name": "averynasser" },
+  "plugins": [{ "name": "prompt-bar", "source": "./" }]
+}
